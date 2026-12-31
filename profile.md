@@ -1,11 +1,7 @@
-# My profile (sample: replace with your own)
-
-This repo is public, so do not put your phone number, email or home address here.
-
-- Name: Ali Sample
+- Name: Muhammad Haris
 - City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Looking for: Front-end developer, data analysis, and junior python jobs
+- Skills: Python, SQL, Git, HMTL, CSS, JavaScript, Excel
+- Projects: A data analysis dashboard, and calcultor, audio payer, personal portfolio projects
+- Experience: 2 months of intership in front-end development
 - Languages: Urdu, English
